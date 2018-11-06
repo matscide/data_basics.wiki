@@ -16,3 +16,37 @@
 * search: search for a pattern
 * match: match an entire string or substring based on a pattern
 
+***
+Tokenization
+
+from nltk.tokenize import sent_tokenize
+from nltk.tokenize import word_tokenize
+
+re.search()
+re.matcg() - from the beginning of the word
+
+***
+
+OR is represented using |
+Define a group using ()
+Define explicit character ranges using []
+
+pattern	matches	example
+[A-Za-z]+	upper and lowercase English alphabet	'ABCDEFghijk'
+[0-9]	numbers from 0 to 9	9
+[A-Za-z\-\.]+	upper and lowercase English alphabet, - and .	'My-Website.com'
+(a-z)	a, - and z	'a-z'
+(\s+l,)	spaces or a comma	', '
+
+***
+
+## Bag-of-words
+
+### nlkt word_tokenize
+Lemmatization
+Stemming
+removing Stop words, punctuation
+
+### gensim
+Dictionary
+Tf-idf with gensim (term frequency - inverse document frequency)
