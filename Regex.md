@@ -50,3 +50,5 @@ removing Stop words, punctuation
 ### gensim
 Dictionary
 Tf-idf with gensim (term frequency - inverse document frequency)
+`from gensim.models.tfidfmodel import TfidfModel`
+`tfidf = TfidfModel(corpus)`
