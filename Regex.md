@@ -53,3 +53,7 @@ Tf-idf with gensim (term frequency - inverse document frequency)
 
 `from gensim.models.tfidfmodel import TfidfModel`
 `tfidf = TfidfModel(corpus)`
+
+### NER - Named Entity Recognition (nltk.pos_tag())
+
+nltk.ne_chunk (tree structure)
